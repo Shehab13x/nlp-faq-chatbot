@@ -1,0 +1,250 @@
+{
+  "test_utterances": 67,
+  "threshold": 0.2,
+  "comparison": {
+    "classifier": {
+      "test_accuracy": 0.7612,
+      "train_accuracy": 1.0,
+      "correct": 51,
+      "total": 67,
+      "answered_by": {
+        "classifier": 58,
+        "fallback": 6,
+        "rule": 3
+      },
+      "errors": 16
+    },
+    "similarity": {
+      "test_accuracy": 0.6418,
+      "train_accuracy": 1.0,
+      "correct": 43,
+      "total": 67,
+      "answered_by": {
+        "fallback": 2,
+        "rule": 3,
+        "similarity": 62
+      },
+      "errors": 24
+    }
+  },
+  "per_intent": {
+    "availability": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "contact": {
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1-score": 0.333,
+      "support": 4.0
+    },
+    "data_analysis": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "django": {
+      "precision": 0.667,
+      "recall": 0.5,
+      "f1-score": 0.571,
+      "support": 4.0
+    },
+    "fallback": {
+      "precision": 0.444,
+      "recall": 1.0,
+      "f1-score": 0.615,
+      "support": 4.0
+    },
+    "goodbye": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.667,
+      "support": 2.0
+    },
+    "greeting": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "ml": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.667,
+      "support": 4.0
+    },
+    "payment": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.857,
+      "support": 4.0
+    },
+    "pricing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "process": {
+      "precision": 0.429,
+      "recall": 0.75,
+      "f1-score": 0.545,
+      "support": 4.0
+    },
+    "revisions": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "scraping": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "services": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "support": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "tech_stack": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "thanks": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "timeline": {
+      "precision": 0.667,
+      "recall": 0.5,
+      "f1-score": 0.571,
+      "support": 4.0
+    },
+    "macro avg": {
+      "precision": 0.817,
+      "recall": 0.764,
+      "f1-score": 0.768,
+      "support": 67.0
+    },
+    "weighted avg": {
+      "precision": 0.803,
+      "recall": 0.761,
+      "f1-score": 0.761,
+      "support": 67.0
+    }
+  },
+  "errors": [
+    {
+      "utterance": "when would it be ready",
+      "expected": "timeline",
+      "predicted": "fallback",
+      "score": 0.142
+    },
+    {
+      "utterance": "what is the expected duration",
+      "expected": "timeline",
+      "predicted": "revisions",
+      "score": 0.397
+    },
+    {
+      "utterance": "do you know django rest framework",
+      "expected": "django",
+      "predicted": "tech_stack",
+      "score": 0.786
+    },
+    {
+      "utterance": "can you make an internal tool with user accounts",
+      "expected": "django",
+      "predicted": "fallback",
+      "score": 0.224
+    },
+    {
+      "utterance": "do you build recommendation systems",
+      "expected": "ml",
+      "predicted": "django",
+      "score": 0.357
+    },
+    {
+      "utterance": "can you compare a few models and tell me which is best",
+      "expected": "ml",
+      "predicted": "fallback",
+      "score": 0.121
+    },
+    {
+      "utterance": "do you work with playwright",
+      "expected": "tech_stack",
+      "predicted": "process",
+      "score": 0.255
+    },
+    {
+      "utterance": "will you show me a draft before the end",
+      "expected": "process",
+      "predicted": "fallback",
+      "score": 0.167
+    },
+    {
+      "utterance": "what if I want to add a feature later",
+      "expected": "revisions",
+      "predicted": "support",
+      "score": 0.244
+    },
+    {
+      "utterance": "do you need money before starting",
+      "expected": "payment",
+      "predicted": "process",
+      "score": 0.58
+    },
+    {
+      "utterance": "do you help after the project is finished",
+      "expected": "support",
+      "predicted": "timeline",
+      "score": 0.319
+    },
+    {
+      "utterance": "how many projects are you working on",
+      "expected": "availability",
+      "predicted": "contact",
+      "score": 0.347
+    },
+    {
+      "utterance": "can I see some of your previous work",
+      "expected": "contact",
+      "predicted": "process",
+      "score": 0.334
+    },
+    {
+      "utterance": "shall we jump on a call",
+      "expected": "contact",
+      "predicted": "process",
+      "score": 0.231
+    },
+    {
+      "utterance": "do you have a github I can look at",
+      "expected": "contact",
+      "predicted": "fallback",
+      "score": 0.156
+    },
+    {
+      "utterance": "I will message you next week",
+      "expected": "goodbye",
+      "predicted": "availability",
+      "score": 0.313
+    }
+  ]
+}

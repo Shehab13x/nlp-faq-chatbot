@@ -1,0 +1,68 @@
+utterance,tag
+hey can you build me something in python,greeting
+good afternoon are you free for a chat,greeting
+hello there I found your profile,greeting
+what kind of jobs do you take,services
+can you tell me what you work on,services
+I need help with a python task,services
+how much would a small scraper cost,pricing
+what do you charge for a django project,pricing
+is there a fixed price or hourly,pricing
+send me a price for this project,pricing
+how long does a scraper take,timeline
+when would it be ready,timeline
+can it be done in five days,timeline
+what is the expected duration,timeline
+I want to collect prices from a competitor site,scraping
+can your script pull data from a marketplace every night,scraping
+is scraping amazon possible,scraping
+I need all listings from this website exported to excel,scraping
+can you build a login page and admin for my app,django
+I need a database backed web app,django
+do you know django rest framework,django
+can you make an internal tool with user accounts,django
+I have a csv with two years of orders and want insights,data_analysis
+can you turn my spreadsheet into charts,data_analysis
+I need someone to clean a messy excel file,data_analysis
+can you find patterns in my customer data,data_analysis
+can you train a model to predict if a customer will leave,ml
+I want to forecast next month sales with machine learning,ml
+do you build recommendation systems,ml
+can you compare a few models and tell me which is best,ml
+which libraries do you use for scraping,tech_stack
+do you work with playwright,tech_stack
+what database do you prefer,tech_stack
+do you use docker for deployment,tech_stack
+how do we start working together,process
+what information do you need from me first,process
+will you show me a draft before the end,process
+do you send regular updates,process
+can I get extra changes after the first version,revisions
+what if I want to add a feature later,revisions
+how many rounds of edits do you allow,revisions
+are bug fixes included,revisions
+do you accept paypal,payment
+can I pay in two parts,payment
+do you need money before starting,payment
+will you send me an invoice,payment
+what happens if the script stops working next month,support
+do you help after the project is finished,support
+will you explain how the code works,support
+can I come back to you for maintenance,support
+can you start on monday,availability
+are you busy right now,availability
+how many projects are you working on,availability
+do you have room for a small job this week,availability
+what is the best way to reach you,contact
+can I see some of your previous work,contact
+shall we jump on a call,contact
+do you have a github I can look at,contact
+thank you so much,thanks
+that was helpful thanks,thanks
+cheers appreciate the quick answer,thanks
+bye for now,goodbye
+I will message you next week,goodbye
+do you also make android apps,fallback
+can you design a poster for me,fallback
+do you repair laptops,fallback
+can you manage my social media accounts,fallback

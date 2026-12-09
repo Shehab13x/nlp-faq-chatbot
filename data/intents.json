@@ -1,0 +1,270 @@
+{
+  "bot_name": "Nour - freelance Python developer",
+  "note": "Every reply here is a labelled training example for the matcher. Prices and timings are illustrative placeholders for this demo: edit them before using the bot on a real site.",
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey there", "good morning", "good evening", "good day",
+        "hi, are you available for a project", "hello, I need a python developer",
+        "hey, can I ask you something", "salam", "hi there", "hello, I saw your ad",
+        "hi, quick question", "hey, are you the python developer", "hi, do you freelance",
+        "hello, I have a project for you", "hey, hope you are well"
+      ],
+      "responses": [
+        "Hi! I build Python automation, scrapers, Django apps and data analysis. What do you need?",
+        "Hello! Tell me what you want to build and I will tell you what it takes and what it costs."
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "what services do you offer", "what can you do", "what kind of work do you take",
+        "which services are available", "what do you build", "can you help me with a python project",
+        "what is your specialty", "what type of projects do you do", "do you do automation work",
+        "what are your skills", "what exactly do you do", "can you take on a python job",
+        "which kind of development do you handle", "do you build tools for businesses",
+        "what do you offer for data work", "is automation something you do"
+      ],
+      "responses": [
+        "Four things mostly: Python automation scripts, web scraping and data extraction, Django web apps, and data analysis or machine learning on your data.",
+        "I take Python automation, scraping, Django backends, and data analysis projects. If it is not a fit I will say so and point you elsewhere."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "how much does it cost", "what is your price", "how much do you charge", "give me a quote",
+        "what is the price for a script", "how much for a small project", "what are your rates",
+        "is it expensive", "price list", "what is your hourly rate", "how much budget should I plan",
+        "cost estimate please", "how much will this cost me", "what would you charge",
+        "do you have a price list", "can you give me an estimate", "what is the budget for this",
+        "how expensive is a django app", "roughly what will it cost", "what is the total price"
+      ],
+      "responses": [
+        "Small scripts usually start around 80 to 150 dollars. Scrapers, Django apps and analysis work are quoted after I see the source and the requirements. You get a fixed price before I start, so it does not move later.",
+        "I quote per project, not per hour. Send me the details and you get a fixed price with a delivery date before any work starts."
+      ]
+    },
+    {
+      "tag": "timeline",
+      "patterns": [
+        "how long will it take", "when can you deliver", "what is the delivery time",
+        "how many days for this", "can you finish this week", "what is your turnaround",
+        "how fast can you build a scraper", "deadline", "how long for a django app",
+        "is next week possible", "how quickly can you start", "how much time do you need",
+        "can you deliver by friday", "what is the estimated time", "how long until it is done",
+        "when will it be finished", "do you work fast", "how many weeks for the project"
+      ],
+      "responses": [
+        "A small script is usually 2 to 4 days. A scraper with cleaning and a report is about a week. A Django app is 2 to 3 weeks depending on the screens. I confirm a date in writing before starting.",
+        "Typical: script 2 to 4 days, scraper around a week, Django app 2 to 3 weeks. Tell me your deadline and I will say honestly if it is realistic."
+      ]
+    },
+    {
+      "tag": "scraping",
+      "patterns": [
+        "can you scrape a website", "I need data from a site", "web scraping project",
+        "can you extract product prices", "scrape listings for me", "collect data from a marketplace",
+        "can you build a spider", "scraping with python", "can you get data from a directory site",
+        "I need a scraper that runs daily", "can you crawl a website", "extract data from web pages",
+        "scrape a directory for contacts", "collect listings into a spreadsheet",
+        "can you parse html pages", "download data from a site automatically",
+        "scrape with selenium or playwright", "can you pull prices every night"
+      ],
+      "responses": [
+        "Yes. I build scrapers with requests and BeautifulSoup, or Playwright when the site needs JavaScript. Output is a clean CSV or Excel, and the script can run on a schedule.",
+        "Scraping is my most common project. I handle pagination, rate limits and duplicates, and I hand over the script with a short README so you can run it yourself."
+      ]
+    },
+    {
+      "tag": "django",
+      "patterns": [
+        "do you build django apps", "can you make a web app", "I need a dashboard with login",
+        "django backend developer", "can you build an admin panel", "web application with database",
+        "do you work with flask", "can you build a crud app", "I need a small web portal",
+        "do you do full stack python", "can you build a backend in python",
+        "need a web app with user login", "django or flask project",
+        "build a form and database for me", "can you create an admin dashboard",
+        "do you develop web applications", "can you set up authentication and roles"
+      ],
+      "responses": [
+        "Yes, Django is my main framework. Models, admin, auth, forms, REST endpoints with Django REST Framework, and deployment with gunicorn and nginx.",
+        "I build Django apps with a working admin, login and permissions, and I deploy them so you can click through them, not just read code."
+      ]
+    },
+    {
+      "tag": "data_analysis",
+      "patterns": [
+        "can you analyse my data", "I have an excel file I need cleaned", "data analysis project",
+        "can you make charts from my sales data", "report from my csv", "can you clean a dataset",
+        "pandas analysis", "I need insights from my spreadsheet", "can you build a report from my data",
+        "monthly sales report", "can you analyse sales numbers", "make sense of my data",
+        "pandas data cleaning", "I need a summary of my dataset", "can you produce a report with charts",
+        "exploratory data analysis", "can you merge two excel files"
+      ],
+      "responses": [
+        "Yes. Send the file and I return a cleaned dataset, the charts that matter, and a short written summary of what the numbers say. pandas and matplotlib, delivered as a notebook and a PDF.",
+        "Data analysis is pandas for cleaning and matplotlib for the charts. You get the notebook plus a plain summary you can forward to someone who does not read code."
+      ]
+    },
+    {
+      "tag": "ml",
+      "patterns": [
+        "can you build a machine learning model", "do you do ml projects", "prediction model",
+        "can you train a model on my data", "forecast my sales", "classification model",
+        "do you know scikit learn", "can you predict churn", "machine learning for my business",
+        "regression model for pricing", "can you build a predictive model", "do you do deep learning",
+        "train a classifier for me", "can you do time series forecasting", "scikit learn project",
+        "can you predict a number from historical data", "model evaluation and metrics"
+      ],
+      "responses": [
+        "Yes, with scikit-learn. I start with a simple baseline, then compare a few models on a held-out test set and report honest metrics, including where the model is weak.",
+        "Machine learning is only worth it if the data supports it. I check that first, then build a baseline and a model, and I show you the error, not just the accuracy."
+      ]
+    },
+    {
+      "tag": "tech_stack",
+      "patterns": [
+        "what tools do you use", "which libraries do you work with", "what is your stack",
+        "do you use pandas", "do you know opencv", "what python version", "do you use docker",
+        "do you use git", "which database do you use", "do you know postgres",
+        "what frameworks do you know", "what do you code in", "do you know flask and django",
+        "which python libraries", "do you use aws", "what do you use for scraping",
+        "do you use sql", "which tools do you prefer", "do you know git and docker"
+      ],
+      "responses": [
+        "Python 3, pandas and numpy, requests, BeautifulSoup, Playwright, Django and DRF, scikit-learn, OpenCV, PostgreSQL and SQLite, git, and Docker when the project needs it.",
+        "My usual stack: Python 3, pandas, requests and Playwright for scraping, Django for web, scikit-learn for models, PostgreSQL for data, git for everything."
+      ]
+    },
+    {
+      "tag": "process",
+      "patterns": [
+        "how do you work", "what is your process", "how does the project start",
+        "do we have a call first", "how do we communicate during the project", "what do you need from me",
+        "how do you handle requirements", "will I see progress", "do you send updates",
+        "how does payment work with milestones", "what are the steps to work with you",
+        "how do we begin", "do you need a specification", "how will you keep me updated",
+        "do you work in milestones", "what is your workflow", "can we start with a small test"
+      ],
+      "responses": [
+        "Short brief, then I send a fixed price and a date. During the work you get progress updates and a runnable version early, so problems show up before the deadline, not after.",
+        "We agree the scope in writing, I build in small steps, and you see a working version before the final delivery. Any change in scope is quoted separately."
+      ]
+    },
+    {
+      "tag": "revisions",
+      "patterns": [
+        "how many revisions", "can I ask for changes", "what if I want to change something",
+        "do you offer free fixes", "is there a limit on edits", "can we adjust the scope later",
+        "what if the output is not what I expected", "will you fix bugs after delivery",
+        "can we change the design later", "how do revisions work", "is one round of feedback enough",
+        "can you adjust after review", "what about small tweaks", "do you charge for edits"
+      ],
+      "responses": [
+        "Two rounds of changes are included on the agreed scope. Bugs after delivery are fixed free for 14 days. New features are a separate quote.",
+        "Two revision rounds are included, and anything broken is fixed free for two weeks after delivery. Extra features are quoted separately so there are no surprises."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "how do I pay you", "do you take paypal", "payment methods", "do you want a deposit",
+        "can I pay after delivery", "do you accept bank transfer", "is there a down payment",
+        "how is payment split", "do you invoice", "can we use escrow",
+        "how does payment work", "do you want half upfront", "payment terms",
+        "can I pay with card", "do you accept wise or payoneer", "when do I pay",
+        "do you work with escrow"
+      ],
+      "responses": [
+        "Half up front, half on delivery, through the platform escrow or a direct transfer, whichever you prefer. You get an invoice for every payment.",
+        "50 percent to start, 50 percent when you approve the delivery. Platform escrow is fine, and I invoice each part."
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "do you offer support after delivery", "what happens after the project ends",
+        "can you maintain the script", "do you fix bugs later", "is there a warranty",
+        "what if it breaks in a month", "can I hire you again later", "do you offer maintenance",
+        "will you explain the code", "do you stay available after handover",
+        "will you help if I cannot run it", "do you give documentation",
+        "is maintenance included", "can you teach me how to use it",
+        "what happens after you deliver"
+      ],
+      "responses": [
+        "Every delivery comes with a README and a short walkthrough call. Bugs are fixed free for 14 days, and after that small maintenance is billed hourly.",
+        "You get documentation and a handover call, so you are not stuck if I disappear. Free bug fixes for two weeks, maintenance after that on request."
+      ]
+    },
+    {
+      "tag": "availability",
+      "patterns": [
+        "are you available now", "can you start this week", "do you have capacity",
+        "are you free for a new project", "when can you begin", "are you taking new work",
+        "how soon can you start", "do you have time for one more project", "is your schedule open",
+        "do you have time this week", "can you take the job now", "are you open to new work",
+        "how booked are you", "can you start immediately", "is your schedule free next week"
+      ],
+      "responses": [
+        "I can usually start within two or three days. Tell me the deadline you have and I will confirm the exact start date today.",
+        "I have room for one more project this week. Share the brief and I will confirm the start date and delivery date together."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "how can I reach you", "can we talk on a call", "what is your email", "do you have whatsapp",
+        "can we have a quick meeting", "how do I contact you", "send me your portfolio",
+        "can you send examples of your work", "where can I see your projects",
+        "how do I get in touch", "can we talk on zoom", "what is your number",
+        "can you send me your cv", "where can I find your portfolio", "can we discuss on a call",
+        "how do I hire you"
+      ],
+      "responses": [
+        "Send the brief here and I will reply with questions, a price and a date. If you prefer a call, share two times that suit you and I will confirm one.",
+        "The fastest way is to describe the project here. My GitHub is on the profile page if you want to see how I write code."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "thanks a lot", "great, thank you", "appreciate it",
+        "perfect thanks", "that helps, thanks", "many thanks", "thank you very much",
+        "much appreciated", "ok thanks a lot", "thanks for the info"
+      ],
+      "responses": [
+        "You are welcome. Send the brief whenever you are ready and I will pick it up.",
+        "Anytime. Whenever you want to start, send me the details."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you", "talk later", "that is all for now", "I will come back later",
+        "have a good day", "catch you later", "good bye", "talk to you soon",
+        "I am done for today", "see you next time"
+      ],
+      "responses": [
+        "Goodbye, and good luck with the project.",
+        "Talk soon. The chat stays here whenever you want to continue."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "do you write mobile apps", "can you design my logo", "do you run ads",
+        "can you fix my printer", "do you make videos", "can you translate documents",
+        "I need a lawyer", "do you sell hardware", "can you host my website for free",
+        "can you design a website in wordpress", "do you fix phones", "can you write blog articles",
+        "do you do seo", "can you make a logo animation", "do you sell software licenses",
+        "can you do bookkeeping"
+      ],
+      "responses": [
+        "That is outside what I do. I build Python automation, scrapers, Django apps and data analysis. Want me to point you to someone who does that?",
+        "I cannot help with that one. My work is Python scripts, scraping, Django and data analysis. Tell me if part of your problem fits there."
+      ]
+    }
+  ]
+}

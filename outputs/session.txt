@@ -1,0 +1,21 @@
+you> hi
+bot> Hello! Tell me what you want to build and I will tell you what it takes and what it costs.
+     (intent: greeting  score: 1.0  via rule)
+you> I need product prices scraped from a marketplace every day, can you do that?
+bot> Yes. I build scrapers with requests and BeautifulSoup, or Playwright when the site needs JavaScript. Output is a clean CSV or Excel, and the script can run on a schedule.
+     (intent: scraping  score: 0.867  via classifier)
+you> how much would it cost and how long would it take?
+bot> I quote per project, not per hour. Send me the details and you get a fixed price with a delivery date before any work starts.
+     (intent: pricing  score: 0.529  via classifier)
+you> do you use django as well?
+bot> Python 3, pandas and numpy, requests, BeautifulSoup, Playwright, Django and DRF, scikit-learn, OpenCV, PostgreSQL and SQLite, git, and Docker when the project needs it.
+     (intent: tech_stack  score: 0.785  via classifier)
+you> can you also train a model to predict which customers will leave?
+bot> Yes, with scikit-learn. I start with a simple baseline, then compare a few models on a held-out test set and report honest metrics, including where the model is weak.
+     (intent: ml  score: 0.954  via classifier)
+you> do you make android apps too?
+bot> That is outside what I do. I build Python automation, scrapers, Django apps and data analysis. Want me to point you to someone who does that?
+     (intent: fallback  score: 0.442  via classifier)
+you> great, thanks
+bot> Anytime. Whenever you want to start, send me the details.
+     (intent: thanks  score: 1.0  via rule)
